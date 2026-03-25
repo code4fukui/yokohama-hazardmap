@@ -1,26 +1,25 @@
 # yokohama-hazardmap
-日本語のREADMEはこちらです: [README.ja.md](README.ja.md)
 
-This repository contains an open-source hazard map application for the city of Yokohama, Japan.
+A Web/Code project by [Code for FUKUI](https://github.com/code4fukui).
 
-## Features
-- Displays polygons representing hazard areas for landslides and flooding
-- Allows toggling between different hazard types
-- Displays markers for emergency shelters in the city
+**Live demo**: https://code4fukui.github.io/yokohama-hazardmap/
 
-## Requirements
-This project uses Deno as the runtime environment. Deno version 1.14.0 or later is required.
+## Technology Stack
 
-## Usage
-To run the application locally:
 
-1. Clone the repository
-2. Install Deno: https://deno.land/
-3. Run the server script: `deno run --allow-net --allow-read serve.js`
-4. Open the application in your web browser at `http://localhost:8000`
+## Project Structure
 
-## Data / API
-The application uses static GeoJSON data stored in the repository to display the hazard polygons. The emergency shelter locations are loaded from a JSON file.
+- `public/` — Static assets (images, fonts, etc.)
+
+## Installation & Setup
+
+No build step required. Clone the repository and open `index.html` in a browser,
+or visit the live demo at https://code4fukui.github.io/yokohama-hazardmap/
+
+## Contributing
+
+Contributions are welcome. Please open an issue or pull request on GitHub.
 
 ## License
-This project is licensed under the [MIT License](LICENSE).
+
+MIT License. See [LICENSE](./LICENSE) for details.
